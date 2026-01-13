@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV – Estructura per blocs</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <!-- NAV -->
+  <header class="topbar" aria-label="Navegació principal">
+    <nav class="nav">
+      <a class="nav__item" href="#sobre-mi">SOBRE MI</a>
+      <a class="nav__item" href="#educacio">EDUCACIÓ</a>
+      <a class="nav__item" href="#experiencia">EXPERIÈNCIA</a>
+      <a class="nav__item" href="#habilitats">HABILITATS</a>
+      <a class="nav__item" href="#contacte">CONTACTE</a>
+    </nav>
+  </header>
+
+  <main class="page">
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="section">
+      <span class="sr-only">section:sobre-mi</span>
+
+      <div class="section__inner about">
+        <div class="box about__left">
+          <span class="sr-only">box:foto-plano</span>
+        </div>
+
+        <div class="about__center">
+          <div class="box about__photo">
+            <span class="sr-only">box:foto-daira</span>
+          </div>
+
+          <div class="box about__text">
+            <span class="sr-only">box:texto-sobre-mi</span>
+          </div>
+        </div>
+
+        <div class="box about__right">
+          <span class="sr-only">box:nota/boton</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"><span class="sr-only">divider</span></div>
+
+    <!-- EDUCACIÓ -->
+    <section id="educacio" class="section">
+      <span class="sr-only">section:educacio</span>
+
+      <div class="section__inner grid3">
+        <details class="card box">
+          <summary class="card__summary">
+            <span class="sr-only">card:educacio-1</span>
+            <span class="card__label">GD</span>
+            <span class="card__chev">▾</span>
+          </summary>
+          <div class="card__body">
+            <div class="box card__content">
+              <span class="sr-only">box:educacio-1-contingut</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="card box">
+          <summary class="card__summary">
+            <span class="sr-only">card:educacio-2</span>
+            <span class="card__label">GSMP</span>
+            <span class="card__chev">▾</span>
+          </summary>
+          <div class="card__body">
+            <div class="box card__content">
+              <span class="sr-only">box:educacio-2-contingut</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="card box">
+          <summary class="card__summary">
+            <span class="sr-only">card:educacio-3</span>
+            <span class="card__label">ACT. COM</span>
+            <span class="card__chev">▾</span>
+          </summary>
+          <div class="card__body">
+            <div class="box card__content">
+              <span class="sr-only">box:educacio-3-contingut</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <div class="divider"><span class="sr-only">divider</span></div>
+
+    <!-- EXPERIÈNCIA -->
+    <section id="experiencia" class="section">
+      <span class="sr-only">section:experiencia</span>
+
+      <div class="section__inner grid3">
+        <details class="card box">
+          <summary class="card__summary">
+            <span class="sr-only">card:experiencia-1</span>
+            <span class="card__label">Ayenda</span>
+            <span class="card__chev">▾</span>
+          </summary>
+          <div class="card__body">
+            <div class="box card__content">
+              <span class="sr-only">box:experiencia-1-text</span>
+            </div>
+            <div class="box card__image">
+              <span class="sr-only">box:experiencia-1-imagen</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="card box">
+          <summary class="card__summary">
+            <span class="sr-only">card:experiencia-2</span>
+            <span class="card__label">Benetton</span>
+            <span class="card__chev">▾</span>
+          </summary>
+          <div class="card__body">
+            <div class="box card__content">
+              <span class="sr-only">box:experiencia-2-text</span>
+            </div>
+            <div class="box card__image">
+              <span class="sr-only">box:experiencia-2-imagen</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="card box">
+          <summary class="card__summary">
+            <span class="sr-only">card:experiencia-3</span>
+            <span class="card__label">Autònoma</span>
+            <span class="card__chev">▾</span>
+          </summary>
+          <div class="card__body">
+            <div class="box card__content">
+              <span class="sr-only">box:experiencia-3-text</span>
+            </div>
+            <div class="box card__image">
+              <span class="sr-only">box:experiencia-3-imagen</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <div class="divider"><span class="sr-only">divider</span></div>
+
+    <!-- HABILITATS -->
+    <section id="habilitats" class="section">
+      <span class="sr-only">section:habilitats</span>
+
+      <div class="section__inner">
+        <div class="box skills">
+          <span class="sr-only">box:habilitats-llistat</span>
+
+          <!-- (Contingut placeholder: el pots treure si vols només caixes) -->
+          <div class="skills__col box">
+            <span class="sr-only">box:habilitats-col-1</span>
+          </div>
+          <div class="skills__col box">
+            <span class="sr-only">box:habilitats-col-2</span>
+          </div>
+          <div class="skills__col box">
+            <span class="sr-only">box:habilitats-col-3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"><span class="sr-only">divider</span></div>
+
+    <!-- CONTACTE -->
+    <section id="contacte" class="section">
+      <span class="sr-only">section:contacte</span>
+
+      <div class="section__inner">
+        <div class="contact">
+          <div class="box contact__title">
+            <span class="sr-only">box:contactame-titulo</span>
+          </div>
+
+          <div class="box contact__form">
+            <span class="sr-only">box:contactame-form</span>
+
+            <div class="contact__row">
+              <div class="box contact__label"><span class="sr-only">label:tel</span></div>
+              <div class="box contact__line"><span class="sr-only">line:tel</span></div>
+            </div>
+
+            <div class="contact__row">
+              <div class="box contact__label"><span class="sr-only">label:email</span></div>
+              <div class="box contact__line"><span class="sr-only">line:email</span></div>
+            </div>
+
+            <div class="contact__row">
+              <div class="box contact__label"><span class="sr-only">label:insta</span></div>
+              <div class="box contact__line"><span class="sr-only">line:insta</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

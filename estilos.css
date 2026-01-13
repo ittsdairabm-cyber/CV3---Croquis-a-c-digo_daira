@@ -1,0 +1,203 @@
+/* Reset bàsic */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* Accessibilitat: text present al codi però invisible */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* “Caixes” del croquis: només contorn */
+.box {
+  border: 2px solid #000;
+  background: transparent;
+}
+
+/* Top navigation */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  border-bottom: 2px solid #000;
+}
+
+.nav {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.nav__item {
+  text-align: center;
+  padding: 14px 8px;
+  text-decoration: none;
+  color: #000;
+  border-right: 2px solid #000;
+  font-weight: 600;
+  letter-spacing: .5px;
+}
+.nav__item:last-child { border-right: 0; }
+
+/* Pàgina */
+.page {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 18px 0 40px;
+}
+
+/* Seccions + separadors (les franges del croquis) */
+.section {
+  padding: 18px 0;
+}
+
+.divider {
+  height: 22px;
+  border-top: 2px solid #000;
+  border-bottom: 2px solid #000;
+  margin: 6px 0;
+}
+
+/* ABOUT */
+.section__inner {
+  width: 100%;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.about__left,
+.about__right {
+  min-height: 210px;
+}
+
+.about__center {
+  display: grid;
+  gap: 12px;
+}
+
+.about__photo {
+  height: 170px;
+}
+
+.about__text {
+  height: 70px;
+}
+
+/* Grids de 3 (educació / experiència) */
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Cards desplegables */
+.card {
+  padding: 0;
+}
+
+.card__summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-bottom: 2px solid #000;
+  cursor: pointer;
+  user-select: none;
+}
+
+.card__summary::-webkit-details-marker { display: none; }
+
+.card__label {
+  font-weight: 700;
+}
+
+.card__chev {
+  font-size: 14px;
+}
+
+.card__body {
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.card__content {
+  height: 140px; /* caixa “text” */
+}
+
+.card__image {
+  height: 70px;  /* caixa “imatge” */
+}
+
+/* Habilitats */
+.skills {
+  padding: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  min-height: 140px;
+}
+
+.skills__col {
+  height: 110px;
+}
+
+/* Contacte */
+.contact {
+  display: grid;
+  gap: 12px;
+  width: min(520px, 100%);
+}
+
+.contact__title {
+  height: 44px;
+  width: 220px;
+}
+
+.contact__form {
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+}
+
+.contact__row {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.contact__label {
+  height: 28px;
+}
+
+.contact__line {
+  height: 28px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about { grid-template-columns: 1fr; }
+  .grid3 { grid-template-columns: 1fr; }
+  .skills { grid-template-columns: 1fr; }
+  .nav { grid-template-columns: 1fr; }
+  .nav__item { border-right: 0; border-bottom: 2px solid #000; }
+  .nav__item:last-child { border-bottom: 0; }
+}
